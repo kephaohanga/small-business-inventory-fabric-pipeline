@@ -5,6 +5,12 @@ All amounts in **Kenyan Shillings (KES)**. **Synthetic data** — no real busine
 
 ![SBIMS Revenue & Profitability dashboard](dashboard.png)
 
+**Dashboard in action:**
+
+![SBIMS dashboard in action](SBIMS_Dashboard.gif)
+
+📄 [Download the dashboard as PDF](SBIMS_Dashboard.pdf)
+
 ## Architecture
 | Layer | Notebook | What it does |
 |---|---|---|
